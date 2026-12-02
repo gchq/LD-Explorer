@@ -25,10 +25,10 @@
 				>
 					<div>
 						<strong class="text-base">
-							<time datetime={new Date(log.timestamp).toLocaleString()}
-								>{new Date(log.timestamp).toLocaleString()}</time
-							>: {log.title} ({log.type})</strong
-						>
+							<time datetime={new Date(log.timestamp).toLocaleString()}>
+								{new Date(log.timestamp).toLocaleString()}
+							</time>: {log.title} ({log.type})
+						</strong>
 
 						<p class="font-mono break-words">
 							{log.message}
@@ -38,8 +38,9 @@
 								<code
 									data-testid="log-details"
 									class="block border border-black mt-2 bg-icds-background-primary p-2 w-full dark:border-gray-600"
-									>{JSON.stringify(log.metadata).trim()}</code
 								>
+									{JSON.stringify(log.metadata).trim()}
+								</code>
 							</SummaryDetail>
 						{/if}
 					</div>

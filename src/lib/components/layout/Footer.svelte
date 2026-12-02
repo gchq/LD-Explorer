@@ -15,7 +15,9 @@
 			slot="link"
 			target={external ? '_blank' : undefined}
 			rel={external ? 'noreferrer' : undefined}
-			referrerpolicy={external ? 'no-referrer' : undefined}>{title}</ic-footer-link
+			referrerpolicy={external ? 'no-referrer' : undefined}
 		>
+			{title}
+		</ic-footer-link>
 	{/each}
 </ic-footer>

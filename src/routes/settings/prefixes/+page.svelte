@@ -50,10 +50,14 @@
 
 <PageView heading="Prefixes" subheading="Manage common or custom prefixes">
 	<Heading text="Add Prefix" tag="h3" variant="h4" />
-	<P
-		>Use this form to add a new prefix to the existing list. You can normally find common prefixes
-		on <Link href="https://prefix.cc/" external>prefix.cc</Link>.</P
-	>
+	<P>
+		Use this form to add a new prefix to the existing list. You can normally find common prefixes on <Link
+			href="https://prefix.cc/"
+			external
+		>
+			prefix.cc
+		</Link>.
+	</P>
 
 	<form onsubmit={addPrefix}>
 		<TextField
@@ -79,11 +83,11 @@
 	<hr class="my-10" />
 
 	<Heading text="Existing Prefixes" tag="h3" variant="h4" />
-	<P
-		>The following table shows the prefixes that LD Explorer currently understands. These can be
+	<P>
+		The following table shows the prefixes that LD Explorer currently understands. These can be
 		abbreviated (depending on your terms settings) and are available to choose from any prefix
-		browsers within the application.</P
-	>
+		browsers within the application.
+	</P>
 
 	<Button
 		{...restoreDefaultButtonLabel}

@@ -99,13 +99,13 @@
 					<QueryResultsView query={submittedSparql} />
 				{/if}
 			</TabPanel>
-			<TabPanel
-				><PrefixBrowserView
+			<TabPanel>
+				<PrefixBrowserView
 					document={sparqlQuery}
 					onAddPrefix={(prefix) => (sparqlQuery = `${prefix}\n${sparqlQuery}`)}
 					description="Add common prefixes to your SPARQL query."
-				/></TabPanel
-			>
+				/>
+			</TabPanel>
 		{/snippet}
 	</TabNavigation>
 </PageView>

@@ -59,10 +59,9 @@
 		<ListItem>Use most of the app with a screen reader.</ListItem>
 	</List>
 
-	<P
-		>We've also made the text in the app (including user guides) as simple as possible to
-		understand.</P
-	>
+	<P>
+		We've also made the text in the app (including user guides) as simple as possible to understand.
+	</P>
 
 	<P>
 		We've built this app with the following components from ICDS, which uses an
@@ -108,11 +107,11 @@
 	<Heading variant="h3" text="3. What to do if you can't access parts of this app" id="3" />
 	<P>Please reach out via the Github issue boards.</P>
 	<Heading variant="h3" text="4. Reporting accessibility problems with this app" id="4" />
-	<P
-		>We're always looking to improve the accessibility of LD-Explorer. If you find any problems not
+	<P>
+		We're always looking to improve the accessibility of LD-Explorer. If you find any problems not
 		listed in this Statement or think we're not meeting your needs or the needs of others, consider
-		raising them as Github issues.</P
-	>
+		raising them as Github issues.
+	</P>
 	<Heading variant="h3" text="5. Enforcement Procedure" id="5" />
 	<P>
 		The Equality and Human Rights Commission (EHRC) is responsible for enforcing the Public Sector
@@ -128,14 +127,15 @@
 	<P>
 		If you're not happy with how we respond to your complaint, contact the <Link
 			href="https://www.equalityadvisoryservice.com/"
-			>Equality Advisory and Support Service (EASS)
+		>
+			Equality Advisory and Support Service (EASS)
 		</Link>.
 	</P>
 	<Heading variant="h3" text="6. Contacting us" id="6" />
-	<P
-		>You can contact us by raising issues directly on the Github issue board. It isn't possible to
-		visit or contact us in person.</P
-	>
+	<P>
+		You can contact us by raising issues directly on the Github issue board. It isn't possible to
+		visit or contact us in person.
+	</P>
 
 	<Heading variant="h3" text="7. Technical information about this app's accessibility" id="7" />
 	<P>
@@ -143,23 +143,23 @@
 			href="https://www.legislation.gov.uk/uksi/2018/952/contents/made"
 		>
 			The Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations
-			2018 (SI 2018/952)</Link
-		>. The Intelligence Community's Digital Accessibility Policy is how GCHQ makes sure this app and
-		others like it are accessible.
+			2018 (SI 2018/952)
+		</Link>. The Intelligence Community's Digital Accessibility Policy is how GCHQ makes sure this
+		app and others like it are accessible.
 	</P>
 	<Heading variant="h4" text="(a) Compliance status" />
-	<P
-		>This website is fully compliant with the <Link href="https://www.w3.org/TR/WCAG21/"
-			>Web Content Accessibility Guidelines version 2.1 AA standard</Link
-		>.</P
-	>
+	<P>
+		This website is fully compliant with the <Link href="https://www.w3.org/TR/WCAG21/">
+			Web Content Accessibility Guidelines version 2.1 AA standard
+		</Link>.
+	</P>
 	<Heading variant="h3" text="8. Non-accessible content" id="8" />
 	<P>The content listed below is non-accessible for the following reasons.</P>
 	<Heading variant="h4" text="(a) Non-compliance with the accessibility regulations " />
 	<P>We believe this application is compliant with accessibility regulations.</P>
 	<Heading variant="h4" text="(b) Disproportionate burden" />
-	<P
-		>We aren't claiming a disproportionate burden to making any part of LD-Explorer compliant to
+	<P>
+		We aren't claiming a disproportionate burden to making any part of LD-Explorer compliant to
 		accessibility regulations.
 	</P>
 
@@ -170,23 +170,23 @@
 	<P>We do not believe that the application contains non-accessible content.</P>
 
 	<Heading variant="h3" text="9. How we tested this app" id="9" />
-	<P
-		>This app was tested between April and May 2024 by GCHQ. The testing approach is documented in
+	<P>
+		This app was tested between April and May 2024 by GCHQ. The testing approach is documented in
 		<Link href={a11yReportURL}>the Accessibility Conformance Report</Link>. The app was and is
 		currently being tested for compliance with the Web Content Accessibility Guidelines version 2.1
 		level A and level AA success criteria. These tests have been carried out by an internal member
-		of GCHQ staff.</P
-	>
+		of GCHQ staff.
+	</P>
 	<Heading variant="h3" text="10. What we're doing to improve accessibility" id="10" />
-	<P
-		>We will treat accessibility problems as bugs, fully test any significant changes made to the UI
-		and perform full accessibility audits yearly.</P
-	>
+	<P>
+		We will treat accessibility problems as bugs, fully test any significant changes made to the UI
+		and perform full accessibility audits yearly.
+	</P>
 	<Heading variant="h3" text="11. Preparation of this Accessibility Statement" id="11" />
-	<P
-		>This statement was prepared on {statementPrepared}. It was last updated on {statementUpdated}.
+	<P>
+		This statement was prepared on {statementPrepared}. It was last updated on {statementUpdated}.
 		This app was last audited for a11y issues on {appLastAudited}. The test was carried out by a
 		member of GCHQ staff. You can read the
-		<Link href={a11yReportURL}>Accessibility Conformance Report</Link>.</P
-	>
+		<Link href={a11yReportURL}>Accessibility Conformance Report</Link>.
+	</P>
 </PageView>

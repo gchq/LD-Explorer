@@ -35,8 +35,9 @@
 >
 	<i
 		class="ml-2 inline-block w-[24px] h-[24px] stroke-none fill-current relative top-2 text-gray-800"
-		><Filter /></i
 	>
+		<Filter />
+	</i>
 	<input
 		aria-label={label}
 		type="search"
