@@ -30,10 +30,10 @@
 	<IRISearchForm onSubmit={handleSubmit} />
 
 	<Heading text="Common IRIs" variant="h3" />
-	<P
-		>The following is a list of popular IRIs often found in datasets. If present, these can make for
-		a good jumping-off point to start exploring your active datasets.</P
-	>
+	<P>
+		The following is a list of popular IRIs often found in datasets. If present, these can make for
+		a good jumping-off point to start exploring your active datasets.
+	</P>
 	<List listType="ul">
 		{#each popularIris as iri (iri.id)}
 			<ListItem>

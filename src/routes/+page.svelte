@@ -56,9 +56,9 @@
 		<div class="ml-4 py-4">
 			<Heading text="The Solution" tag="h2" variant="h3" />
 			<P>
-				One solution is to apply <Link href="https://en.wikipedia.org/wiki/Linked_data" external
-					>Linked Data</Link
-				> principles to your data, transforming unrelated structured datasets into flexible, inter-related
+				One solution is to apply <Link href="https://en.wikipedia.org/wiki/Linked_data" external>
+					Linked Data
+				</Link> principles to your data, transforming unrelated structured datasets into flexible, inter-related
 				and self-describing graphs. The learning curve associated with these approaches is often steep,
 				with resources often being aimed towards the academic/expert end of the learning spectrum. LD
 				Explorer aims to provide an easier path for learning, experimentation and exploration.
@@ -74,9 +74,11 @@
 		<p>
 			LD-Explorer is a browser-based user interface running on top of the open-source <Link
 				href="https://comunica.dev/"
-				external>Comunica</Link
-			> querying framework. Its core aim is to demystify and democratize linked-data techniques, flattening
-			the learning curve and lowering the barrier to entry.
+				external
+			>
+				Comunica
+			</Link> querying framework. Its core aim is to demystify and democratize linked-data techniques,
+			flattening the learning curve and lowering the barrier to entry.
 		</p>
 	</ic-section-container>
 </div>
@@ -95,11 +97,15 @@
 				linked-data formats such as <Link
 					htmlClass="break-keep"
 					href="https://json-ld.org/"
-					external>JSON-LD</Link
-				>, <Link href="https://en.wikipedia.org/wiki/TriG_(syntax)" external>TriG</Link> and <Link
+					external
+				>
+					JSON-LD
+				</Link>, <Link href="https://en.wikipedia.org/wiki/TriG_(syntax)" external>TriG</Link> and <Link
 					href="https://en.wikipedia.org/wiki/Turtle_(syntax)"
-					external>Turtle</Link
-				>.
+					external
+				>
+					Turtle
+				</Link>.
 			</P>
 			<P>
 				Various remote interfaces are supported (e.g. SPARQL endpoints, Linked-Data Fragments,
@@ -162,18 +168,22 @@
 <div class="md:mt-6 px-4 text-center mb-20">
 	<ic-section-container align="full-width" class="m-auto max-w-6xl">
 		<Heading tag="h2" text="Built using open-source technology" />
-		<P
-			>This software was made possible by several incredible libraries within the linked-data
+		<P>
+			This software was made possible by several incredible libraries within the linked-data
 			JavaScript ecosystem, with much of the underlying data capabilities being provided by <Link
 				href="https://comunica.dev/"
-				external>Comunica</Link
+				external
 			>
+				Comunica
+			</Link>
 			and <Link href="https://github.com/rdfjs/N3.js/" external>N3</Link>. Details about both of
 			these libraries as well as the specificaitons they are both built upon can be found on the <Link
 				href="https://rdf.js.org/#"
-				external>RDFJS website</Link
-			>.</P
-		>
+				external
+			>
+				RDFJS website
+			</Link>.
+		</P>
 
 		<div class="pt-8">
 			<ButtonLink

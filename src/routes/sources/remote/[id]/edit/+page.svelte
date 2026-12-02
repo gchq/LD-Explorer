@@ -21,6 +21,6 @@
 	}
 </script>
 
-<PageView heading="Edit remote source" subheading="Add a new remote data source."
-	><RemoteSourceForm onSubmit={handleSubmit} bind:source /></PageView
->
+<PageView heading="Edit remote source" subheading="Add a new remote data source.">
+	<RemoteSourceForm onSubmit={handleSubmit} bind:source />
+</PageView>

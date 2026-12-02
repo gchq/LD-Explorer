@@ -57,9 +57,9 @@
 			<TableBody>
 				<TableRow>
 					<TableData>Resource</TableData>
-					<TableData
-						><Term term={namedNodeExample} settings={dirtySettings as Settings} /></TableData
-					>
+					<TableData>
+						<Term term={namedNodeExample} settings={dirtySettings as Settings} />
+					</TableData>
 				</TableRow>
 				<TableRow>
 					<TableData>Literal</TableData>

@@ -15,8 +15,10 @@
 	<summary
 		class={clsx(
 			'font-bold hover:decoration-4 hover:underline-offset-4 underline cursor-pointer text-icds-hyperlink'
-		)}>{summaryText}</summary
+		)}
 	>
+		{summaryText}
+	</summary>
 	<div class={clsx(pad && 'py-2 px-4 break-words overflow-hidden')}>
 		{@render children?.()}
 	</div>

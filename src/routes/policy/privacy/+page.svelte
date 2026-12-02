@@ -33,7 +33,8 @@
 		For more information, please read <Link
 			external
 			href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
-			>GitHub's Privacy Statement
+		>
+			GitHub's Privacy Statement
 		</Link>.
 	</P>
 

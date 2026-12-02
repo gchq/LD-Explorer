@@ -21,6 +21,6 @@
 	}
 </script>
 
-<PageView heading="Edit local source" subheading="Add a new local data source."
-	><LocalSourceForm onSubmit={handleSubmit} bind:source /></PageView
->
+<PageView heading="Edit local source" subheading="Add a new local data source.">
+	<LocalSourceForm onSubmit={handleSubmit} bind:source />
+</PageView>

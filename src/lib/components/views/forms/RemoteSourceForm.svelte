@@ -58,8 +58,9 @@
 	See the Comunica website for a full list of <Link
 		external
 		href="https://comunica.dev/docs/query/advanced/source_types/#supported-source-types"
-		>supported source types</Link
-	>. Supported sources include SPARQL endpoints and RDF files in most major formats (including
+	>
+		supported source types
+	</Link>. Supported sources include SPARQL endpoints and RDF files in most major formats (including
 	RDFa-decorated web pages).
 </P>
 <form onsubmit={handleSubmit} class="mt-8 mb-4" action="/sources">

@@ -16,12 +16,12 @@
 </script>
 
 <ic-card-vertical heading={resultText} full-width>
-	<i slot="icon"
-		><Icon>
+	<i slot="icon">
+		<Icon>
 			{#if result == true}<DBTrue />{:else}<DBFalse />{/if}
 		</Icon>
 	</i>
-	<ic-typography slot="message"
-		><P>The ASK query returned a <strong>{result}</strong> result.</P></ic-typography
-	>
+	<ic-typography slot="message">
+		<P>The ASK query returned a <strong>{result}</strong> result.</P>
+	</ic-typography>
 </ic-card-vertical>

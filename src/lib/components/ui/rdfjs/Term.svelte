@@ -55,9 +55,9 @@
 {#if term}
 	<span class={clsx(applyVerticalMargins && 'my-4 inline-block')}>
 		{#if settings.term__showNodeType}
-			<span class={clsx('px-1 mr-1', termTypeDetails[term.termType].colour)}
-				>{termTypeDetails[term.termType].text}</span
-			>
+			<span class={clsx('px-1 mr-1', termTypeDetails[term.termType].colour)}>
+				{termTypeDetails[term.termType].text}
+			</span>
 		{/if}
 		<span
 			class={clsx('block md:inline', term.termType == 'Literal' ? 'wrap-break-word' : 'break-all')}
