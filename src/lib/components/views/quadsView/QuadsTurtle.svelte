@@ -15,7 +15,7 @@
 	$effect(() => {
 		writer.addQuads(quads);
 		writer.end((err, doc) => {
-			ttl = doc;
+			ttl = doc || '';
 		});
 	});
 </script>
