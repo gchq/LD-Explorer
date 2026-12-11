@@ -6,6 +6,7 @@
 		Alert,
 		Button,
 		Link,
+		Switch,
 		Tab,
 		TabNavigation,
 		TabPanel,
@@ -14,7 +15,8 @@
 	import {
 		importJsonLDDocument,
 		importRdfDocument,
-		importRdfaDocument
+		importRdfaDocument,
+		type ImportOptions
 	} from '#lib/util/source.util.ts';
 	import type { IcValueEventDetail } from '@ukic/web-components';
 	import type { LocalSource } from '#lib/stores/sources/local-sources.store.ts';
@@ -34,7 +36,11 @@
 		[key in ImportType]: {
 			label: string;
 			helperText: string;
-			importFunction: (source: LocalSource, document: string) => Promise<void>;
+			importFunction: (
+				source: LocalSource,
+				document: string,
+				options?: ImportOptions
+			) => Promise<void>;
 		};
 	};
 
@@ -48,6 +54,7 @@
 	let parseError = $state('');
 	let selectedTabIndex = $state(LocalDataSourceImportTab.Document);
 	let currentImportType: ImportType = $state('rdf');
+	let skolemize = $state(true);
 
 	// Validation
 	let validationEnabled = $state(false);
@@ -78,7 +85,7 @@
 
 		if (valid)
 			imports[currentImportType]
-				.importFunction(source, document)
+				.importFunction(source, document, { skolemize })
 				.then(() => goto(resolve('sources')))
 				.catch((err: Error) => (parseError = err.message));
 	}
@@ -129,7 +136,14 @@
 						validationErrorMessage={`Please provide a valid ${imports[currentImportType].label} document`}
 					/>
 
-					<Button label="Import" type="submit" variant="primary" />
+					<Switch
+						label="Skolemize blank nodes"
+						helperText="Replace blank nodes with generated IRIs so they can be followed in the explorer."
+						bind:checked={skolemize}
+						onchange={() => {}}
+					/>
+
+					<Button className="mt-6" label="Import" type="submit" variant="primary" />
 					<Link htmlClass="block mt-2" href={resolve('sources')}>Back to Sources</Link>
 				</form>
 			</TabPanel>
