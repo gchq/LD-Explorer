@@ -95,7 +95,7 @@
 				Powered by the <Link href="https://comunica.dev/" external>Comunica</Link> query engine, LD-Explorer
 				provides an interface allowing users to define both local and remote sources in many different
 				linked-data formats such as <Link
-					htmlClass="break-keep"
+					className="break-keep"
 					href="https://json-ld.org/"
 					external
 				>

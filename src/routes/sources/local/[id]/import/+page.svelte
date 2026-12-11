@@ -144,7 +144,7 @@
 					/>
 
 					<Button className="mt-6" label="Import" type="submit" variant="primary" />
-					<Link htmlClass="block mt-2" href={resolve('sources')}>Back to Sources</Link>
+					<Link className="block mt-2" href={resolve('sources')}>Back to Sources</Link>
 				</form>
 			</TabPanel>
 			<TabPanel>

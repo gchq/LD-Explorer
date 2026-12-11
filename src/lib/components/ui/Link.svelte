@@ -7,13 +7,13 @@
 	interface Props {
 		children: Snippet;
 		href: string;
-		htmlClass?: string;
+		className?: string;
 		external?: boolean;
 	}
 
-	let { children, href, htmlClass = '', external = false, ...restOfProps }: Props = $props();
+	let { children, href, className = '', external = false, ...restOfProps }: Props = $props();
 
-	const classes = $derived(clsx(htmlClass, 'break-all'));
+	const classes = $derived(clsx(className, 'break-all'));
 </script>
 
 <ic-link
