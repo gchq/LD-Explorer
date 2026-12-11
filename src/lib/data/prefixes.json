@@ -106,5 +106,9 @@
 	{
 		"label": "sosa",
 		"iri": "http://www.w3.org/ns/sosa/"
+	},
+	{
+		"label": "lde-genid",
+		"iri": "https://ld-explorer.invalid/.well-known/genid/"
 	}
 ]

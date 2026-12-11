@@ -8,16 +8,31 @@ import { RdfaParser } from 'rdfa-streaming-parser';
 import type { Source } from '#lib/stores/sources/sources.store.ts';
 import type { Writable } from 'svelte/store';
 import { logger } from '#lib/stores/logger.store.ts';
+import { skolemizeQuad } from '#lib/util/skolem.ts';
 import { v4 as uuid } from 'uuid';
+
+export interface ImportOptions {
+	/** Replace blank nodes with generated IRIs so they can be followed in the explorer */
+	skolemize?: boolean;
+}
+
+// Returns a function that prepares each quad for the store, skolemizing blank nodes if requested.
+function quadResolver({ skolemize }: ImportOptions = {}): (quad: Quad) => Quad {
+	if (!skolemize) return (quad) => quad;
+	const importId = uuid();
+	return (quad) => skolemizeQuad(quad, importId);
+}
 
 function applyStreamingParser(
 	source: LocalSource,
 	document: string,
-	parser: JsonLdParser | RdfaParser
+	parser: JsonLdParser | RdfaParser,
+	options?: ImportOptions
 ): Promise<void> {
+	const resolveQuad = quadResolver(options);
 	return new Promise((resolve, reject) => {
 		const store: N3Store = source.n3Store as N3Store;
-		parser.on('data', (quad: Quad) => store.addQuad(quad));
+		parser.on('data', (quad: Quad) => store.addQuad(resolveQuad(quad)));
 		parser.on('error', reject);
 		parser.on('end', resolve);
 
@@ -27,20 +42,25 @@ function applyStreamingParser(
 }
 
 // Import an array of quads into a local source
-export async function importQuads(source: LocalSource, quads: Quad[]) {
+export async function importQuads(source: LocalSource, quads: Quad[], options?: ImportOptions) {
 	const store: N3Store = source.n3Store as N3Store;
-	store.addQuads(quads);
+	store.addQuads(quads.map(quadResolver(options)));
 }
 
 // Import a single RDF document into a local source
-export async function importRdfDocument(source: LocalSource, document: string): Promise<void> {
+export async function importRdfDocument(
+	source: LocalSource,
+	document: string,
+	options?: ImportOptions
+): Promise<void> {
+	const resolveQuad = quadResolver(options);
 	return new Promise((resolve, reject) => {
 		const store: N3Store = source.n3Store as N3Store;
 		const parser = new N3Parser();
 		parser.parse(document, (error, quad, prefixes) => {
 			if (error) reject(error);
 			else {
-				if (quad) store.addQuad(quad);
+				if (quad) store.addQuad(resolveQuad(quad));
 				else {
 					logger.addInfo('RDF Document Import', 'Finished importing document', {
 						prefixes: JSON.stringify(prefixes)
@@ -53,13 +73,21 @@ export async function importRdfDocument(source: LocalSource, document: string): 
 }
 
 // Import a single RDFa document into a local source
-export async function importRdfaDocument(source: LocalSource, document: string): Promise<void> {
-	return applyStreamingParser(source, document, new RdfaParser());
+export async function importRdfaDocument(
+	source: LocalSource,
+	document: string,
+	options?: ImportOptions
+): Promise<void> {
+	return applyStreamingParser(source, document, new RdfaParser(), options);
 }
 
 // import a single JSONLD document into a local source
-export async function importJsonLDDocument(source: LocalSource, document: string): Promise<void> {
-	return applyStreamingParser(source, document, new JsonLdParser());
+export async function importJsonLDDocument(
+	source: LocalSource,
+	document: string,
+	options?: ImportOptions
+): Promise<void> {
+	return applyStreamingParser(source, document, new JsonLdParser(), options);
 }
 
 /**

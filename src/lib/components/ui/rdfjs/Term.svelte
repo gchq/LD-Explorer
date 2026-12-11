@@ -45,6 +45,8 @@
 		Quad: { colour: 'bg-lime-400 text-black', text: 'Triple Term' }
 	};
 
+	let typeDetails = $derived(termTypeDetails[term.termType]);
+
 	let termDisplayValue = $derived(
 		term.value && settings.term__abbreviateCommonPrefixes
 			? abbreviateTermPrefix(term.value || '', $prefixes)
@@ -55,8 +57,8 @@
 {#if term}
 	<span class={clsx(applyVerticalMargins && 'my-4 inline-block')}>
 		{#if settings.term__showNodeType}
-			<span class={clsx('px-1 mr-1', termTypeDetails[term.termType].colour)}>
-				{termTypeDetails[term.termType].text}
+			<span class={clsx('px-1 mr-1', typeDetails.colour)}>
+				{typeDetails.text}
 			</span>
 		{/if}
 		<span
