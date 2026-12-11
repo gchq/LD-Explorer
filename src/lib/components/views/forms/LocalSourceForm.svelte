@@ -79,6 +79,6 @@
 		{#if source.id.length}
 			<Button label="Remove Source" variant="destructive" type="reset" onclick={handleRemove} />
 		{/if}
-		<Link htmlClass="block mt-2" href={resolve('sources')}>Back to Sources</Link>
+		<Link className="block mt-2" href={resolve('sources')}>Back to Sources</Link>
 	</div>
 </form>
